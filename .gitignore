@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+firmware/.pio/
+firmware/hex/
+INNO/build/
+INNO/SI5351ToolkitSetup_*.exe
+INNO/SI5351ToolkitSetup_*.zip
+INNO/SI5351ToolkitSetup_*.sha256.txt
+Thumbs.db

@@ -1,0 +1,13 @@
+SI5351 Toolkit v1.0.0
+=====================
+
+v1.0.0: first version.
+        - Frequencies: every output on / off and its frequency, tuning with the mouse wheel, sweep
+          (once, repeat, up and down).
+        - Parameters: chip, crystal, load capacitance, correction; per output PLL, drive, invert,
+          power, disabled state, source, integer mode, phase.
+        - PLL / Reference: fixed PLL frequencies, CLKIN (Si5351C), fanout, VCXO (Si5351B),
+          spread spectrum, calibration helper.
+        - Phase / Quadrature: two outputs with a phase offset (I/Q).
+        - Status flags, I2C scan, all registers read and write, terminal.
+        - Settings stored in the Nano: it starts on its own without a PC. Profiles on the PC.
