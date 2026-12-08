@@ -71,7 +71,7 @@ gets power - a fixed reference, test oscillator or LO without a PC. Raw register
 
 ## Firmware protocol
 
-The Nano takes plain text commands over USB serial (115200 baud), so any terminal or script can drive it too:
+The Nano takes plain text commands over USB serial (38400 baud), so any terminal or script can drive it too:
 
 ```text
 FREQ 0 1407400000      CLK0 to 14.074 MHz (frequencies in 0.01 Hz)

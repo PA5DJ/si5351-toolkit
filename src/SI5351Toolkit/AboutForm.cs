@@ -51,7 +51,7 @@ public sealed class AboutForm : Form
         flow.Controls.Add(new Label
         {
             Text = "Controls a Si5351A / B / C clock generator through an Arduino Nano\r\n" +
-                   "running the SI5351 Toolkit firmware (USB serial, 115200 baud).",
+                   "running the SI5351 Toolkit firmware (USB serial, 38400 baud).",
             AutoSize = true,
             Margin = new Padding(3, 0, 3, 12),
         });

@@ -1,5 +1,9 @@
-SI5351 Toolkit v1.0.0
+SI5351 Toolkit v1.0.1
 =====================
+
+v1.0.1: the USB link to the Nano runs at 38400 baud instead of 115200. Nanos with a CH340 USB chip
+        lost characters now and then at 115200. Flash the new firmware (flash_firmware.bat or the
+        SI5351-NANO.hex in the Firmware folder): program 1.0.1 does not talk to firmware 1.0.0.
 
 v1.0.0: first version.
         - Frequencies: every output on / off and its frequency, tuning with the mouse wheel, sweep

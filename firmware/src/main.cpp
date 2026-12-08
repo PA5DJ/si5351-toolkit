@@ -2,7 +2,8 @@
 //  SI5351 Toolkit - firmware for an Arduino Nano (ATmega328P)
 //
 //  Drives a Si5351A / B / C clock generator over I2C (A4 = SDA, A5 = SCL) and
-//  takes line based ASCII commands on the USB serial port (115200 baud, 8N1).
+//  takes line based ASCII commands on the USB serial port (38400 baud, 8N1;
+//  115200 is 2.1 % off on a 16 MHz Nano and CH340 adapters drop characters).
 //  The PC program "SI5351 Toolkit" speaks this protocol; it can also be used
 //  from any serial terminal. See PROTOCOL.md for the full command list.
 //
@@ -17,7 +18,7 @@
 #include <si5351.h>
 
 #define FW_NAME    "SI5351-NANO"
-#define FW_VERSION "1.0.0"
+#define FW_VERSION "1.0.1"
 
 #define LED_PIN    13
 #define LINE_MAX   80
@@ -815,7 +816,7 @@ done:
 void setup()
 {
   pinMode(LED_PIN, OUTPUT);
-  Serial.begin(115200);
+  Serial.begin(38400);
 
   Config c;
   bool stored = cfgLoad(&c);

@@ -23,7 +23,7 @@ public sealed class Response
 /// </summary>
 public sealed class SerialLink : IDisposable
 {
-    public const int Baud = 115200;
+    public const int Baud = 38400;   // 115200 is 2.1 % off on a 16 MHz Nano: CH340 adapters drop characters
 
     private SerialPort? port;
     private readonly SemaphoreSlim gate = new(1, 1);

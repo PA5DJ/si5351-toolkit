@@ -14,6 +14,8 @@
 - **Libraries live in the repository** (PA5DJ: "put all libraries in the project"): Arduino AVR core 1.8.6 (Nano
   variant, Wire, EEPROM) in `firmware\arduino`, Etherkit Si5351 2.5.0 in `firmware\lib\Si5351`, System.IO.Ports
   .nupkg files in `packages\` with `nuget.config` (`<clear/>`, local source only). Tools are NOT in the repository.
+- Serial is **38400 baud** (since 1.0.1), not 115200: on a 16 MHz Nano 115200 is 2.1 % off and CH340 Nanos dropped
+  characters. Keep `SerialLink.Baud` and `Serial.begin` equal.
 - Flash is ~92 % full on the ATmega328P: keep firmware additions small (F() strings).
 - `src\SI5351Toolkit\` - WinForms .NET 10, layout in code (no designer). `SerialLink` (one command at a time,
   waits for OK/ERR), `Model.cs` (`Profile` = all settings; `ReadFirmwareConfig` parses `CFG?`, `ToCommands`

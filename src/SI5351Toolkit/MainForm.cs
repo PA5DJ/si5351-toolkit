@@ -8,7 +8,7 @@ namespace SI5351Toolkit;
 /// </summary>
 public sealed partial class MainForm : Form
 {
-    public const string Version = "1.0.0";
+    public const string Version = "1.0.1";
     public const string AppName = "SI5351 Toolkit";
 
     private readonly SerialLink link = new();

@@ -9,8 +9,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>SI5351Toolkit</AssemblyName>
     <RootNamespace>SI5351Toolkit</RootNamespace>
-    <AssemblyVersion>1.0.0.0</AssemblyVersion>
-    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.1.0</AssemblyVersion>
+    <FileVersion>1.0.1.0</FileVersion>
     <Company>PA5DJ</Company>
     <Product>SI5351 Toolkit</Product>
     <Copyright>Copyright © 2026 Björn Pasteuning - PA5DJ</Copyright>

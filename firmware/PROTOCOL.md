@@ -1,6 +1,7 @@
-# SI5351 Toolkit - serial protocol (firmware 1.0.0)
+# SI5351 Toolkit - serial protocol (firmware 1.0.1)
 
-USB serial, **115200 baud, 8N1**. One command per line (`\n` or `\r\n`), not case sensitive, arguments
+USB serial, **38400 baud, 8N1** (115200 is 2.1 % off on a 16 MHz Nano and CH340 adapters then drop
+characters; 38400 is 0.2 % off). One command per line (`\n` or `\r\n`), not case sensitive, arguments
 separated by spaces or commas. Each command gets zero or more data lines and then exactly **one** final
 line: `OK` or `ERR <reason>`. At start-up the Nano sends `READY SI5351-NANO <version> <found 0|1>`.
 
